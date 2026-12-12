@@ -1,6 +1,9 @@
 # 8 Implementation of error detection using CRC CCITT [16 bit] technique
 
 # CRC-16 Bit Error Detection 
+**Name : Nancy Caroleine P R**
+
+**Reg No : 212223060181**
 
 ## 🧠 AIM
 To write a program for error detection using the Cyclic Redundancy Check (CRC-16 bit) technique.
